@@ -1,0 +1,21 @@
+# Binaries & build output
+go-practice
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# Test & coverage files
+*.test
+*.out
+coverage.txt
+
+# Environment & editor files
+.env
+.DS_Store
+.idea/
+.vscode/
+*.swp
