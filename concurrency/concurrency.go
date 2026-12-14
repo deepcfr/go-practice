@@ -12,7 +12,7 @@ import (
 // waitgroup is used to co-ordinate multiple goroutines
 
 func Generate(nums ...int) <-chan int {
-	out := make(chan int)
+	out := make(chan int) // bi-directional
 
 	go func() {
 		defer close(out)
